@@ -1,4 +1,4 @@
--- Run this once to set up the database before starting the app
+
 
 CREATE DATABASE IF NOT EXISTS user_management;
 USE user_management;
